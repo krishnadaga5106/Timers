@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Timers:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Timers_jar</output-path>
+    <root id="archive" name="Timers.jar">
+      <element id="module-output" name="Timers" />
+    </root>
+  </artifact>
+</component>
