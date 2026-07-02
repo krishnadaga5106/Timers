@@ -50,17 +50,19 @@ public class Timer {
         long minutes = (duration % 3_600_000) / 60_000;
         float seconds = (duration % 60_000) / 1000f;
 
+        String pau = paused ? " (paused)" : "";
+
         if (hours > 0) {
-            return String.format("%s: %d hr %d min %.2f sec",
-                    name, hours, minutes, seconds);
+            return String.format("%s: %d hr %d min %.2f sec%s",
+                    name, hours, minutes, seconds, pau);
         }
 
         if (minutes > 0) {
-            return String.format("%s: %d min %.2f sec",
-                    name, minutes, seconds);
+            return String.format("%s: %d min %.2f sec%s",
+                    name, minutes, seconds, pau);
         }
 
-        return String.format("%s: %.2f sec", name, seconds);
+        return String.format("%s: %.2f sec%s", name, seconds, pau);
     }
 }
 
